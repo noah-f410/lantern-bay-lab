@@ -37,6 +37,11 @@ Open the address it prints, usually <http://localhost:5173>.
 
 You play one and the other two fight beside you.
 
+### Infinite health
+
+Turn on infinite health in Settings, before a night or in the middle of one, and no keeper loses any
+health. Hits still land and push. A night that used it does not count as your quickest.
+
 ### The watch
 
 Turning back the watch returns the keeper you are playing to where they stood eight seconds ago, with

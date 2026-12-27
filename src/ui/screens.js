@@ -214,6 +214,7 @@ export class Screens {
         pick('Look up and down', 'invert', [[false, 'Normal'], [true, 'Inverted']]),
         slider('Camera shake', 'shake', 0, 1),
         pick('Picture', 'quality', [['auto', 'Automatic'], ['low', 'Light'], ['medium', 'Full'], ['high', 'Sharp']]),
+        pick('Infinite health', 'infiniteHealth', [[false, 'Off'], [true, 'On']]),
         main('Back', back),
       ),
       back,

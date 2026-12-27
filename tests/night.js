@@ -6,8 +6,8 @@ import { Materials } from '../src/view/materials.js';
 export const STEP = 1 / 60;
 
 /** A night with nothing drawn, ready to be stepped by hand. */
-export function night({ difficulty = 'calm', seed = 1, checkpoint = null } = {}) {
-  return new Game({ figures: new Figures(new Materials()), difficulty, seed, checkpoint });
+export function night({ difficulty = 'calm', seed = 1, ...options } = {}) {
+  return new Game({ figures: new Figures(new Materials()), difficulty, seed, ...options });
 }
 
 /** Runs the rules for a while. The intent can be fixed, or worked out afresh each step. */
