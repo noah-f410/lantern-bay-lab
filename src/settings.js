@@ -10,6 +10,7 @@ const DEFAULTS = () => ({
   invert: false,
   shake: gentle() ? 0.25 : 1,
   quality: 'auto',
+  infiniteHealth: false,
   muted: false,
   best: {},
 });

@@ -18,7 +18,7 @@ const FIRE_REACH = 4.2;
 
 /** One night in the harbor. Holds every rule and no drawing code; the view listens to it. */
 export class Game extends Emitter {
-  constructor({ figures, difficulty = 'rough', seed = 1, checkpoint = null }) {
+  constructor({ figures, difficulty = 'rough', seed = 1, checkpoint = null, infiniteHealth = false }) {
     super();
     this.root = new Group();
     this.figures = figures;
@@ -53,6 +53,21 @@ export class Game extends Emitter {
     this.undertow = new Undertow(this);
     this.director = new Director(this);
     this.on('undertow', ({ phase }) => this.director.undertowChanged(phase));
+    this.setInfiniteHealth(infiniteHealth);
+  }
+
+  /**
+   * With infinite health, hits still land and push, but no keeper loses any health. It can change in
+   * the middle of a night, and the night remembers that it was used.
+   */
+  setInfiniteHealth(on) {
+    this.infiniteHealth = on;
+    if (!on) return;
+    this.stats.infiniteHealth = true;
+    for (const hero of this.heroes) {
+      if (!hero.standing) hero.rise(1);
+      hero.mend(hero.maxHp);
+    }
   }
 
   /** Starts the night once everyone who wants to listen is listening. */

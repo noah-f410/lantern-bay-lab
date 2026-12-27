@@ -97,7 +97,8 @@ class App {
 
   #newNight(checkpoint = null) {
     this.game?.dispose();
-    this.game = new Game({ figures: this.figures, difficulty: this.settings.difficulty, seed: Math.floor(Math.random() * 1e9), checkpoint });
+    const { difficulty, infiniteHealth } = this.settings;
+    this.game = new Game({ figures: this.figures, difficulty, seed: Math.floor(Math.random() * 1e9), checkpoint, infiniteHealth });
     this.stage.show(this.game);
     this.hud.listen(this.game);
     this.sound.listen(this.game);
@@ -193,7 +194,8 @@ class App {
     }
     this.hud.show(false);
     const { difficulty } = this.settings;
-    const quickest = this.settings.finished(difficulty, seconds);
+    // A night that could not be lost sets no record.
+    const quickest = !stats.infiniteHealth && this.settings.finished(difficulty, seconds);
     await wait(0.8);
     this.#fade(1, 1.6);
     await wait(1.8);
@@ -219,6 +221,7 @@ class App {
   #apply(name) {
     if (name === 'quality') this.stage.screen.setQuality(this.settings.quality);
     else if (name === 'shake') this.stage.rig.shake = this.settings.shake;
+    else if (name === 'infiniteHealth') this.game.setInfiniteHealth(this.settings.infiniteHealth);
     else this.sound.level();
   }
 

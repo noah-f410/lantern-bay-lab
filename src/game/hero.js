@@ -229,7 +229,7 @@ export class Hero {
     if (!this.standing || this.safe > 0 || this.game.outcome) return 0;
     const share = this.active ? 1 : 0.55;
     const amount = damage * this.game.difficulty.creatureDamage * share;
-    this.hp = Math.max(0, this.hp - amount);
+    if (!this.game.infiniteHealth) this.hp = Math.max(0, this.hp - amount);
     this.safe = 0.3;
     this.flash = 1;
     if (from) {
