@@ -1,0 +1,21 @@
+{
+  "name": "ebb-and-toll",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A 3D action game about three lantern keepers, a missing tide and eight borrowed seconds.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test \"tests/**/*.test.js\""
+  },
+  "dependencies": {
+    "@fontsource/alegreya-sans": "^6.0.0",
+    "@fontsource/im-fell-double-pica-sc": "^6.0.0",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "vite": "^8.4.6"
+  }
+}
