@@ -1,0 +1,44 @@
+{
+  "models": {
+    "modular_fort_01": {},
+    "modular_wooden_pier": { "ratio": 0.4 },
+    "cannon_01": { "ratio": 0.4 },
+    "dutch_ship_medium": { "ratio": 0.6 },
+    "wooden_barrels_01": { "ratio": 0.5 },
+    "wooden_crate_01": {},
+    "wooden_lantern_01": { "ratio": 0.6, "size": 512 },
+    "Lantern_01": { "ratio": 0.25, "size": 512 },
+    "street_lamp_01": { "ratio": 0.3 },
+    "street_lamp_02": { "ratio": 0.4, "size": 512 },
+    "rock_face_01": {},
+    "rock_face_02": { "ratio": 0.7 },
+    "rock_moss_set_01": { "ratio": 0.35 },
+    "rock_moss_set_02": { "ratio": 0.35 },
+    "boulder_01": { "ratio": 0.1 },
+    "stone_fire_pit": {},
+    "large_castle_door": { "ratio": 0.6 },
+    "pocket_watch": { "ratio": 0.6, "size": 512 },
+    "fishermans_hat": { "ratio": 0.4, "size": 512 },
+    "bronze_whale_statue": {},
+    "wooden_bucket_01": { "size": 512 },
+    "ocean_buoy": { "ratio": 0.5 }
+  },
+  "textures": {
+    "cobblestone_floor_08": { "maps": ["color", "normal", "arm"] },
+    "medieval_blocks_05": { "maps": ["color", "normal", "arm"] },
+    "white_plaster_02": { "maps": ["color", "normal", "arm"] },
+    "roof_slates_03": { "maps": ["color", "normal", "arm"] },
+    "dark_wooden_planks": { "maps": ["color", "normal", "arm"] },
+    "weathered_brown_planks": { "maps": ["color", "normal", "arm"] },
+    "seaside_rock": { "maps": ["color", "normal", "arm"], "size": 512 },
+    "coral_stone_wall": { "maps": ["color", "normal", "arm"], "size": 512 },
+    "caban": { "maps": ["normal"], "size": 512 },
+    "rough_linen": { "maps": ["normal"], "size": 512 },
+    "knitted_fleece": { "maps": ["normal"], "size": 512 },
+    "brown_leather": { "maps": ["color", "normal"], "size": 512 }
+  },
+  "skies": {
+    "night": { "slug": "kloppenheim_07_puresky", "resolution": "2k" },
+    "dawn": { "slug": "kloppenheim_06_puresky", "resolution": "1k" }
+  }
+}

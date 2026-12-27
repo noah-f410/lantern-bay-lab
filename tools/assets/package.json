@@ -1,0 +1,16 @@
+{
+  "name": "harbor-asset-tools",
+  "private": true,
+  "type": "module",
+  "description": "Downloads the Poly Haven assets the game uses and shrinks them for the web.",
+  "scripts": {
+    "fetch": "node fetch.mjs"
+  },
+  "dependencies": {
+    "@gltf-transform/core": "4.5.1",
+    "@gltf-transform/extensions": "4.5.1",
+    "@gltf-transform/functions": "4.5.1",
+    "meshoptimizer": "^0.25.0",
+    "sharp": "^0.34.0"
+  }
+}
