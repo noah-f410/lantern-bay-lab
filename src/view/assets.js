@@ -102,10 +102,13 @@ export class Assets {
   #prepare(scene) {
     scene.traverse((node) => {
       if (!node.isMesh) return;
-      const glass = node.material.transparent;
+      const { material } = node;
+      const glass = material.transparent;
       node.castShadow = !glass;
       node.receiveShadow = !glass;
-      if (glass) node.material.depthWrite = false;
+      if (glass) material.depthWrite = false;
+      // The lantern's solid brass is marked as letting light through, and three.js draws the whole scene again for that.
+      if (material.transmission) material.transmission = 0;
     });
   }
 
